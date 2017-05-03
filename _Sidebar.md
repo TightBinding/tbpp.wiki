@@ -1,1 +1,1 @@
-- [Home](Home.md)
+- [Home](https://github.com/TightBinding/tbpp/wiki/Home)
