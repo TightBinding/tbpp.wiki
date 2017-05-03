@@ -1,8 +1,5 @@
-Welcome to the TightBinding++ wiki!
-
-## About TightBinding++
-
-TightBinding++ is a framework for simulating quantum tight-binding models.
+Welcome to the TightBinding++ user documentation. TightBinding++ is a
+framework for simulating quantum tight-binding models.
 
 *The software is currently under heavy development.*
 
@@ -23,4 +20,4 @@ The main features include:
 
 ## License
 TightBinding++ is licensed under the GNU General Public License version 3.
-See [license](LICENSE) for the full license.
+See [license](https://github.com/TightBinding/tbpp/blob/master/LICENSE) for the full license.
